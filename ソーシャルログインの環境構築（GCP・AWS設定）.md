@@ -42,7 +42,7 @@ Google API コンソールの左側のナビゲーションペインで、[OAuth
 [Authorized domains] (承認済みドメイン) には、「amazoncognito.com」と入力します。　　<br>
 入力しないと、後で OAuth クライアント ID を作成するときに [Amazon Cognito ドメイン]　　を使用できなくなります。　　<br>
 
-（参考）
+（参考）　　<br>
 https://qiita.com/takeshi_hirosue/items/1c32e43816ea1d6a204d　　<br>
 →Qiitaの日本語記事です。　<br>
 　同様の流れで実装されています。
