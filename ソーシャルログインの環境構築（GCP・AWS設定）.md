@@ -18,7 +18,7 @@ Googleソーシャルログインを実装するためにAWS、GCPの環境を�
 gitからクローン後下記コマンドの打鍵をよろしくお願いします。　<br>
 Amplifyの設定もGitのようにローカル・リモートで管理されており、　<br>
 リモートの設定をローカルに反映させる作業となります。　<br>
-$ npm install -g @aws-amplify/cli　　　<br>
+
 $ amplify configure　　<br>
 $ amplify init　　<br>
 $ amplify pull　　<br>
