@@ -32,7 +32,7 @@ https://ui.docs.amplify.aws/react/connected-components/authenticator#quick-start
 →Amplfyでのソーシャルログイン実装のドキュメントです。　<br>
 基本的にはこれに沿って進めていただければ問題ないかと思います。 
 
-※注１
+※注１　<br>
  ＞amplify add auth     ## "amplify update auth" if already configured　　
 　上記についてはすでに実施済みのため”amplify update auth”の打鍵をよろしくお願いします。
 
