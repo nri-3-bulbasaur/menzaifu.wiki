@@ -30,19 +30,15 @@ https://ui.docs.amplify.aws/react/connected-components/authenticator#quick-start
 →Amplfyでのソーシャルログイン実装のドキュメントです。　<br>
 基本的にはこれに沿って進めていただければ問題ないかと思います。 
 
+※注１
  ＞amplify add auth     ## "amplify update auth" if already configured　　
-
-　上記の部分についてはすでに実施済みのため”amplify update auth”の打鍵をよろしくお願いします。
-
-※注１　<br>
-[Authorized domains] (承認済みドメイン) には、「amazoncognito.com」と入力します。
-重要: このドメインを入力する必要があります。入力しないと、後で OAuth クライアント ID を作成するときに [Amazon Cognito ドメイン](https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-domain.html)を使用できなくなります。
+　上記についてはすでに実施済みのため”amplify update auth”の打鍵をよろしくお願いします。
 
 ※注２　<br>
 GCPにてOAuth 同意画面を設定する際　<br>
 Google API コンソールの左側のナビゲーションペインで、[OAuth consent screen] (OAuth 同意画面) を選択した後　　<br>
 [Authorized domains] (承認済みドメイン) には、「amazoncognito.com」と入力します。　　<br>
-このドメインを入力する必要があります。入力しないと、後で OAuth クライアント ID を作成するときに [Amazon Cognito ドメイン]　　<br>(https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-user-pools-domain.html)を使用できなくなります。　　<br>
+入力しないと、後で OAuth クライアント ID を作成するときに [Amazon Cognito ドメイン]　　を使用できなくなります。　　<br>
 
 （参考）
 https://qiita.com/takeshi_hirosue/items/1c32e43816ea1d6a204d　　<br>
