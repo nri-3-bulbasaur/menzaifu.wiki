@@ -50,3 +50,15 @@ https://qiita.com/takeshi_hirosue/items/1c32e43816ea1d6a204d　　<br>
 https://www.youtube.com/watch?v=8KwZNn56F78  
 →動画で説明されているものです。　<br>
 　流れを把握するにはこちらがわかりやすいかもです。 
+
+## 課題について
+現状Local環境でのソーシャルログインは確認出来ていますが　<br>
+AWSにデプロイした後のソーシャルログインが疎通できてない状態です。　<br>
+ローカルからステージング環境に反映させる際、Googleでのソーシャルログイン後のリダイレクトURIをlocalhostから
+アプリのURIに変更する必要があるのですが単純に書き換えただけではエラーとなってしまっています。
+・AWS設定画面　<br>
+(Amplify)
+https://ap-northeast-1.admin.amplifyapp.com/admin/d4mynp1yvqb1q/staging/auth
+![スクリーンショット 2022-11-24 15 32 23](https://user-images.githubusercontent.com/111128681/203710804-9dc0d3fb-ebf9-4c16-b0e0-d7c7a4cd1d5e.png)
+・GCP設定画面　<br>
+![スクリーンショット 2022-11-24 15 31 23](https://user-images.githubusercontent.com/111128681/203710588-25d79d50-0a4f-46dc-8776-0b12196c6c59.png)
