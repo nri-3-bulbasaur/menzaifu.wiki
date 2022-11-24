@@ -11,19 +11,33 @@ Googleソーシャルログインを実装するためにAWS、GCPの環境を�
 現状GCPの設定が個人のアカウントで設定されてしまっているため、
 再度設定し直していただく必要があります。
 
-* 手順について
+* Amplify初期設定手順　<br>
 
-https://docs.amplify.aws/lib/auth/social/q/platform/js/
+gitからクローン後下記コマンドの打鍵をよろしくお願いします。　<br>
+Amplifyの設定もGitのようにローカル・リモートで管理されており、　<br>
+リモートの設定をローカルに反映させる作業となります。　<br>
+$ npm install -g @aws-amplify/cli　　　<br>
+$ amplify configure　　<br>
+$ amplify init　　<br>
+$ amplify pull　　<br>
 
-https://ui.docs.amplify.aws/react/connected-components/authenticator#quick-start→Amplfyでのソーシャルログイン実装の公式ドキュメントです。基本的にはこれに沿って進めていただければ問題ないかと思います。
+* ソーシャルログイン設定手順（GCP〜AWSの設定まで）　<br>
+（環境設定手順）　　<br>
+https://docs.amplify.aws/lib/auth/social/q/platform/js/  
+（UI設定、ソース修正手順）　<br>
+https://ui.docs.amplify.aws/react/connected-components/authenticator#quick-start    
+→Amplfyでのソーシャルログイン実装のドキュメントです。　<br>
+基本的にはこれに沿って進めていただければ問題ないかと思います。  
 
-https://www.youtube.com/watch?v=8KwZNn56F78
-→動画で説明されているものです。
+ ＞amplify add auth     ## "amplify update auth" if already configured　　
+
+　上記の部分についてはすでに実施済みのため”amplify update auth”の打鍵をよろしくお願いします。
+
+https://qiita.com/takeshi_hirosue/items/1c32e43816ea1d6a204d　　<br>
+→Qiitaの日本語記事です。　<br>
+　同様の流れで実装されています。
+
+https://www.youtube.com/watch?v=8KwZNn56F78  
+→動画で説明されているものです。　<br>
 　流れを把握するにはこちらがわかりやすいかもです。
 
-
-他の人
-isatall CLI -g 
-amplify configure
-amplify init
-pull
