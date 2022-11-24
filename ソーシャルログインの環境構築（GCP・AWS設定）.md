@@ -22,6 +22,7 @@ $ amplify init　　<br>
 $ amplify pull　　<br>
 
 * ソーシャルログイン設定手順（GCP〜AWSの設定まで）　<br>
+
 （環境設定手順）　　<br>
 https://docs.amplify.aws/lib/auth/social/q/platform/js/  
 （UI設定、ソース修正手順）　<br>
