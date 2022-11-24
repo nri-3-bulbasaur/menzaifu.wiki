@@ -54,10 +54,10 @@ https://www.youtube.com/watch?v=8KwZNn56F78
 ## 課題について
 現状Local環境でのソーシャルログインは確認出来ていますが　<br>
 AWSにデプロイした後のソーシャルログインが疎通できてない状態です。　<br>
-ローカルからステージング環境に反映させる際、Googleでのソーシャルログイン後のリダイレクトURIをlocalhostから
-アプリのURIに変更する必要があるのですが単純に書き換えただけではエラーとなってしまっています。
+ローカルからステージング環境に反映させる際、Googleでのソーシャルログイン後のリダイレクトURIをlocalhostから　アプリのURIに変更する必要があります。
+ただ、下記AWS、GCP両環境のURIを単純に書き換えただけではエラーとなってしまっています。　<br>
 ・AWS設定画面　<br>
-(Amplify)
+(Amplify)　<br>
 https://ap-northeast-1.admin.amplifyapp.com/admin/d4mynp1yvqb1q/staging/auth
 ![スクリーンショット 2022-11-24 15 32 23](https://user-images.githubusercontent.com/111128681/203710804-9dc0d3fb-ebf9-4c16-b0e0-d7c7a4cd1d5e.png)
 ・GCP設定画面　<br>
